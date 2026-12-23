@@ -286,6 +286,7 @@ No Wayland-specific requirements, so you can use your xorg solution of choice to
 
 * [Haruna](https://invent.kde.org/multimedia/haruna) - Video player built with Qt/QML and libmpv
 * [mpv](https://github.com/mpv-player/mpv) - Command line video player
+* [Veela](https://github.com/shahaayush265/veela) - Hardware-accelerated Rust media player using Wayland `wp_viewporter`, `libplacebo`, and GPUI
 
 ## Wallpaper
 
